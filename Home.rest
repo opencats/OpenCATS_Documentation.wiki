@@ -22,7 +22,7 @@ into two separate efforts:
 * This open-source OpenCATS system: http://www.opencats.org
 * The commercial CATS product: http://www.catsone.com
 
-.. image:: [[https://github.com/cptr13/OpenCATS_Documentation/docs/_static/uoc1.png|alt=octocat]]
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/uoc1.png
 The commercial CATS product is a highly polished, professionally supported, hosted software service.
 
 OpenCATS, on the other hand, has somewhat less functionality, is installed on your server(s), and is supported only by you -- with some help from the development community.
